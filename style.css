@@ -81,14 +81,10 @@
 .planet-badge.miniature{width:36px;height:36px;border-radius:50%;background:#9fc7ad}.planet-badge.miniature svg{width:19px;height:19px}
 .solar-star{position:absolute;width:5px;height:5px;border-radius:50%;background:#bde0a7;box-shadow:0 0 13px 3px #bde0a75b;animation:solar-pulse 2.6s ease-in-out infinite}
 .s1{top:15%;left:22%}.s2{top:80%;left:79%;animation-delay:1s}.s3{top:33%;left:89%;animation-delay:1.7s}
-.motion-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 2px 13px;font-size:10px;color:#cfe4c9}
-.motion-toggle{border:1px solid #c4dfbe66;background:#18383280;color:#f2f7ed;border-radius:30px;padding:5px 10px;white-space:nowrap;cursor:pointer;font-size:11px;line-height:1.2;font-weight:650}
-.motion-toggle:hover{background:#275b47}
+.solar-caption{margin:0 0 13px;text-align:center;font-size:10px;color:#cfe4c9;line-height:1.4}
 @keyframes solar-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 @keyframes solar-pulse{0%,100%{opacity:.45;scale:.8}50%{opacity:1;scale:1.4}}
-html[data-motion="off"] .orbit-track,html[data-motion="off"] .planet-badge,html[data-motion="off"] .bg-track,html[data-motion="off"] .solar-star{animation-play-state:paused!important}
-html[data-motion="off"] .hero-copy,html[data-motion="off"] .hero-aside,html[data-motion="off"] .metrics,html[data-motion="off"] .revealed .section-head,html[data-motion="off"] .revealed .expert-card,html[data-motion="off"] .revealed .project,html[data-motion="off"] .revealed .split,html[data-motion="off"] .revealed .contact-inner{animation:none!important}
-@media(prefers-reduced-motion:reduce){html:not([data-motion="on"]) .orbit-track,html:not([data-motion="on"]) .planet-badge,html:not([data-motion="on"]) .bg-track,html:not([data-motion="on"]) .solar-star{animation-play-state:paused!important}}
+@media(prefers-reduced-motion:reduce){.orbit-track,.planet-badge,.bg-track,.solar-star{animation-play-state:paused!important}}
 .experience-summary{display:grid;grid-template-columns:auto auto 1fr;gap:25px;align-items:center;background:#eef2e6;border:1px solid #d5ded3;border-radius:12px;padding:21px 26px;margin:0 0 30px}
 .experience-summary>div{display:flex;flex-direction:column;gap:5px}
 .experience-label{font-size:11px;letter-spacing:.07em;text-transform:uppercase;font-weight:750;color:#487063}
@@ -113,3 +109,6 @@ html[data-motion="off"] .hero-copy,html[data-motion="off"] .hero-aside,html[data
 @media(max-width:365px){.planet-badge{width:56px;height:45px}.planet-badge span{font-size:8.5px}.planet-badge svg{width:19px;height:19px}.solar-core svg{width:26px;height:26px}.solar-core span{font-size:9px}.experience-summary{grid-template-columns:1fr}.experience-summary p{grid-column:1}.metric strong[data-total-experience]{font-size:18px}}
 /* Keep orbit badges comfortably separated at narrower widths. */
 .outer-ring,.orbit-outer{width:78%}.inner-ring,.orbit-inner{width:43%}
+
+/* Defensive asset fallback: geometry is bounded even if a future stylesheet is partially unavailable. */
+.hr-orbit-background svg,.solar-scene svg,.skill-icon svg,.linkedin-icon{max-width:100%;max-height:100%;fill:none;stroke:currentColor}.hr-orbit-background{height:100%;width:100%}.solar-scene{overflow:hidden}.svg-library{display:block;position:absolute;width:0;height:0;overflow:hidden;}

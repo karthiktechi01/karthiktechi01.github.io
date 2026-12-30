@@ -124,18 +124,6 @@
     }),{threshold:0.12});
     document.querySelectorAll(".section").forEach(section=>observer.observe(section));
   }
-  const motion=qs("#motion-toggle"), root=document.documentElement;
-  const motionPreference=window.matchMedia("(prefers-reduced-motion: reduce)");
-  let manualMotion=null;
-  const syncMotion=()=>{
-    const off=manualMotion===null?motionPreference.matches:!manualMotion;
-    root.dataset.motion=off?"off":"on";
-    motion.textContent=off?"Play motion":"Pause motion";
-    motion.setAttribute("aria-pressed",String(off));
-  };
-  syncMotion();
-  motion.addEventListener("click",()=>{manualMotion=root.dataset.motion==="off";syncMotion();});
-  if(typeof motionPreference.addEventListener==="function")motionPreference.addEventListener("change",syncMotion);
   const nav=qs("#nav"), button=qs(".nav-toggle");
   button.addEventListener("click",()=>{const open=nav.classList.toggle("open");button.setAttribute("aria-expanded",String(open));});
   nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");button.setAttribute("aria-expanded","false");}));
