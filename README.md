@@ -30,3 +30,7 @@ Your personal email is included as the public contact address; your home address
 - Keka_POSH_Certificate.pdf: the original supplied Keka Academy POSH certification dated 18 August 2026, linked from the certifications section. Review before public upload; if you prefer to keep the original certificate private, remove the file and certificate field in profile.js and remove the static certificate link from index.html.
 
 The animated HR graphic and icons are self-contained. The Keka logo is cropped from your supplied certificate; clicking it opens a certificate collection. Add later Keka credentials in profile.js with provider: "keka", a name, issuer, detail, and certificate PDF filename (upload each PDF too). The original certificate link and LinkedIn profile are public once published.
+
+Career calculator: each job in profile.js has start and end in YYYY-MM format. Use end: null for a current job. The site calculates elapsed employment months, merging overlapping periods, and updates automatically. Since day-level employment dates are not supplied, these are month-based estimates. The footer uses the earliest listed career year. The company url field sets its employer website link.
+
+The HR solar-system background and orbiting icons run automatically, with a Play/Pause motion button and reduced-motion support. AI-assisted workflow improvement is described as practical tool usage, not a formal qualification.

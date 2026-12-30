@@ -34,6 +34,11 @@
   </header>
   <main id="main">
     <section class="hero" id="home">
+<div class="hr-orbit-background" aria-hidden="true">
+  <div class="bg-track bg-outer"><span class="bg-icon top"><svg viewBox="0 0 24 24"><use href="#hr-people"/></svg></span><span class="bg-icon bottom"><svg viewBox="0 0 24 24"><use href="#hr-shield"/></svg></span></div>
+  <div class="bg-track bg-inner"><span class="bg-icon left"><svg viewBox="0 0 24 24"><use href="#hr-calendar"/></svg></span><span class="bg-icon right"><svg viewBox="0 0 24 24"><use href="#hr-wallet"/></svg></span></div>
+</div>
+
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="eyebrow"><span class="dot"></span> <span data-text="location">Hyderabad, India</span></p>
@@ -50,44 +55,27 @@
             <div class="card-top">
 <span>PROFESSIONAL PROFILE</span><span>HR / PAYROLL</span>
 </div>
-            <svg class="hr-visual" viewBox="0 0 390 245" role="img" aria-labelledby="hr-visual-title" xmlns="http://www.w3.org/2000/svg">
-  <title id="hr-visual-title">An animated network connecting people, payroll, policies and HR systems</title>
-  <g stroke="#a0bfa7" stroke-opacity=".24" fill="none"><circle cx="195" cy="122" r="101" stroke-dasharray="3 7"/><ellipse cx="195" cy="122" rx="154" ry="88"/></g>
-  <g stroke="#a7c7b0" stroke-width="1.5" stroke-dasharray="5 6" opacity=".65">
-    <path d="M195 122 53 65M195 122 337 65M195 122 53 182M195 122 337 182"/>
-  </g>
-  <g class="gear-spin" style="transform-origin:195px 122px">
-    <g fill="#79a88e">
-      <rect x="184" y="42" width="22" height="26" rx="4"/>
-      <rect x="184" y="176" width="22" height="26" rx="4"/>
-      <rect x="115" y="111" width="26" height="22" rx="4"/>
-      <rect x="249" y="111" width="26" height="22" rx="4"/>
-      <rect x="184" y="42" width="22" height="26" rx="4" transform="rotate(45 195 122)"/>
-      <rect x="184" y="42" width="22" height="26" rx="4" transform="rotate(135 195 122)"/>
-      <rect x="184" y="42" width="22" height="26" rx="4" transform="rotate(225 195 122)"/>
-      <rect x="184" y="42" width="22" height="26" rx="4" transform="rotate(315 195 122)"/>
-      <circle cx="195" cy="122" r="67"/>
-    </g>
-    <circle cx="195" cy="122" r="55" fill="#264d42" stroke="#bde0a7" stroke-width="1.5"/>
-  </g>
-  <g class="people-center" fill="none" stroke="#dbeccc" stroke-width="3" stroke-linecap="round">
-    <circle cx="195" cy="104" r="12" fill="#bde0a7" stroke="none"/><path d="M173 150v-7c0-12 10-20 22-20s22 8 22 20v7" fill="#bde0a7" stroke="none"/>
-    <circle cx="168" cy="114" r="8"/><path d="M153 145v-4q0-13 13-13M237 145v-4q0-13-13-13"/><circle cx="222" cy="114" r="8"/>
-    <path d="M160 154h70" stroke="#8fb69d" stroke-width="1.5"/>
-  </g>
-  <g class="float-node float-one" transform="translate(9 38)">
-    <rect width="88" height="55" rx="10" fill="#f9f7ee"/><g transform="translate(32 7)" fill="none" stroke="#295b46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#hr-wallet" width="24" height="24"/></g><text x="44" y="43" font-size="10" font-weight="700" text-anchor="middle" fill="#254e3d">Payroll</text>
-  </g>
-  <g class="float-node float-two" transform="translate(293 38)">
-    <rect width="88" height="55" rx="10" fill="#dbeccc"/><g transform="translate(32 7)" fill="none" stroke="#295b46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#hr-shield" width="24" height="24"/></g><text x="44" y="43" font-size="10" font-weight="700" text-anchor="middle" fill="#254e3d">HR Policies</text>
-  </g>
-  <g class="float-node float-three" transform="translate(9 155)">
-    <rect width="88" height="55" rx="10" fill="#dbeccc"/><g transform="translate(32 7)" fill="none" stroke="#295b46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#hr-calendar" width="24" height="24"/></g><text x="44" y="43" font-size="10" font-weight="700" text-anchor="middle" fill="#254e3d">Attendance</text>
-  </g>
-  <g class="float-node float-four" transform="translate(293 155)">
-    <rect width="88" height="55" rx="10" fill="#f9f7ee"/><g transform="translate(32 7)" fill="none" stroke="#295b46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#hr-systems" width="24" height="24"/></g><text x="44" y="43" font-size="10" font-weight="700" text-anchor="middle" fill="#254e3d">HRMS</text>
-  </g>
-</svg>
+            <div class="solar-scene" aria-label="HR solar system: payroll, policies, attendance, HRMS, recruitment and workforce orbit around people operations" role="img">
+  <div class="solar-core" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><use href="#hr-people"/></svg>
+    <span>People</span>
+  </div>
+  <div class="orbit-ring outer-ring" aria-hidden="true"></div>
+  <div class="orbit-ring inner-ring" aria-hidden="true"></div>
+  <div class="orbit-track orbit-outer" aria-hidden="true">
+    <div class="planet north"><div class="planet-badge"><svg viewBox="0 0 24 24"><use href="#hr-wallet"/></svg><span>Payroll</span></div></div>
+    <div class="planet east"><div class="planet-badge"><svg viewBox="0 0 24 24"><use href="#hr-shield"/></svg><span>Policies</span></div></div>
+    <div class="planet south"><div class="planet-badge"><svg viewBox="0 0 24 24"><use href="#hr-systems"/></svg><span>HRMS</span></div></div>
+    <div class="planet west"><div class="planet-badge"><svg viewBox="0 0 24 24"><use href="#hr-calendar"/></svg><span>Attendance</span></div></div>
+  </div>
+  <div class="orbit-track orbit-inner" aria-hidden="true">
+    <div class="planet north"><div class="planet-badge miniature"><svg viewBox="0 0 24 24"><use href="#hr-recruit"/></svg></div></div>
+    <div class="planet south"><div class="planet-badge miniature"><svg viewBox="0 0 24 24"><use href="#hr-message"/></svg></div></div>
+  </div>
+  <span class="solar-star s1" aria-hidden="true"></span><span class="solar-star s2" aria-hidden="true"></span><span class="solar-star s3" aria-hidden="true"></span>
+</div>
+<div class="motion-controls"><span>People at the center of HR</span><button type="button" id="motion-toggle" class="motion-toggle" aria-pressed="false">Pause motion</button></div>
+
 
             <div class="card-name">
 <strong data-text="name">Koppolu Karthik</strong><span data-text="headline">HR &amp; Payroll Coordinator</span>
@@ -101,7 +89,7 @@
 <strong>45</strong><span>Stores supported in salary-sheet coordination</span>
 </div>
 <div class="metric">
-<strong>2</strong><span>Industries: QSR and retail</span>
+<strong data-total-experience>2 yrs 6 mos</strong><span>Total HR experience</span>
 </div>
 <div class="metric">
 <strong>MBA</strong><span>Human Resource Management</span>
@@ -131,23 +119,24 @@
 </div>
 <p>Hands-on experience in QSR and retail environments.</p>
 </div>
+<div class="experience-summary"><div><span class="experience-label">Total professional experience</span><strong data-total-experience>2 yrs 6 mos</strong></div><div><span class="experience-label">Professional journey</span><strong class="experience-start" data-career-range>2024 – Present</strong></div><p>Calculated from employment months; overlapping transition months are counted once. Updated automatically.</p></div>
 <div class="timeline" id="experience-list">
 <article class="job"><div class="job-period">Apr 2026 – Present</div>
 <div>
 <h3>HR &amp; Payroll Coordinator</h3>
-<p class="job-company">Bagel Brigade Foods LLP</p>
+<a class="job-company company-link" href="https://bagelbrigade.in" target="_blank" rel="noopener noreferrer">Bagel Brigade Foods LLP <span class="external-mark" aria-hidden="true">↗</span></a>
 </div>
-<span class="tag">QSR</span></article><article class="job"><div class="job-period">Sep 2025 – Apr 2026</div>
-<div>
-<h3>HR Executive</h3>
-<p class="job-company">Maangalya Shopping Mall Pvt. Ltd.</p>
-</div>
-<span class="tag">Retail</span></article><article class="job"><div class="job-period">Jun 2024 – Sep 2025</div>
+<div class="job-meta"><span class="tag">QSR</span><span class="tenure">8 mos</span></div></article><article class="job"><div class="job-period">Sep 2025 – Apr 2026</div>
 <div>
 <h3>Human Resource Executive</h3>
-<p class="job-company">Pure O Natural Retail Private Limited</p>
+<a class="job-company company-link" href="https://maangalya.shop/" target="_blank" rel="noopener noreferrer">Maangalya Shopping Mall Pvt. Ltd. <span class="external-mark" aria-hidden="true">↗</span></a>
 </div>
-<span class="tag">Retail</span></article>
+<div class="job-meta"><span class="tag">Retail</span><span class="tenure">7 mos</span></div></article><article class="job"><div class="job-period">Jun 2024 – Sep 2025</div>
+<div>
+<h3>Human Resource Executive</h3>
+<a class="job-company company-link" href="https://www.pureonaturalretail.com/" target="_blank" rel="noopener noreferrer">Pure O Natural Retail Private Limited <span class="external-mark" aria-hidden="true">↗</span></a>
+</div>
+<div class="job-meta"><span class="tag">Retail</span><span class="tenure">1 yr 3 mos</span></div></article>
 </div>
 </div>
     </section>
@@ -164,7 +153,7 @@
 <article class="expert-card"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#hr-wallet"/></svg></span><h3>Payroll &amp; HR operations</h3>
 <p>Payroll updates, attendance verification, salary-sheet coordination and monthly reporting.</p></article><article class="expert-card"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#hr-people"/></svg></span><h3>Workforce management</h3>
 <p>Shift, leave and weekly-off coordination across multiple stores.</p></article><article class="expert-card"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#hr-recruit"/></svg></span><h3>Talent acquisition</h3>
-<p>Offline hiring, onboarding, training support and workforce planning.</p></article><article class="expert-card"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#hr-systems"/></svg></span><h3>HRMS &amp; reporting</h3>
+<p>Expert in blue-collar hiring, offline recruitment, onboarding, training support and multi-store workforce planning.</p></article><article class="expert-card"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#hr-systems"/></svg></span><h3>HRMS &amp; reporting</h3>
 <p>Keka HRMS, 247HRM, Microsoft Excel and employee record administration.</p></article><article class="expert-card"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#hr-shield"/></svg></span><h3>Statutory compliance</h3>
 <p>Experience with PF, ESI and NAPS registration support and employee awareness.</p></article><article class="expert-card"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#hr-message"/></svg></span><h3>Employee relations</h3>
 <p>Employee meetings, workforce communication and coordination with store managers.</p></article>
@@ -204,9 +193,9 @@
 <h3>Recruitment &amp; employee onboarding</h3>
 </div>
 <div class="project-body">
-<p>Coordinated offline recruitment, supported new-store staffing and onboarding, and assisted employee training and workforce planning.</p>
+<p>Specialized in blue-collar hiring and offline recruitment, supported new-store staffing and onboarding, and assisted employee training and workforce planning.</p>
 <div class="tags">
-<span class="tag">Recruitment</span><span class="tag">Onboarding</span><span class="tag">Manpower</span>
+<span class="tag">Blue-collar hiring</span><span class="tag">Onboarding</span><span class="tag">Manpower</span>
 </div>
 </div></article><article class="project"><div class="project-top">
 <p class="eyebrow">Administration</p>
@@ -218,6 +207,10 @@
 <span class="tag">Compliance</span><span class="tag">Excel</span><span class="tag">Reporting</span>
 </div>
 </div></article>
+<article class="project project-feature"><div class="project-top">
+<p class="eyebrow">Practical process improvement</p><h3>AI-assisted HR workflow improvement</h3>
+</div><div class="project-body"><p>Use AI tools to assist with HR document drafting, spreadsheet formulas, reporting and workflow planning, with human review of outputs before use.</p>
+<div class="tags"><span class="tag">AI-assisted productivity</span><span class="tag">Excel</span><span class="tag">Human review</span></div></div></article>
 </div>
 </div>
     </section>
@@ -269,7 +262,7 @@
 </div></section>
   </main>
   <footer class="footer"><div class="wrap footer-inner">
-<span>© <span id="year">2026</span> <span data-text="name">Koppolu Karthik</span></span><a href="#home">Back to top ↑</a>
+<div class="footer-identity"><span>© <span id="year">2026</span> <span data-text="name">Koppolu Karthik</span></span><span class="footer-career">HR career since <span data-career-start>2024</span></span></div><a href="#home">Back to top ↑</a>
 </div></footer>
   <dialog id="keka-dialog" class="certificate-dialog" aria-labelledby="keka-dialog-title">
     <div class="dialog-heading"><span class="keka-logo"><img src="keka-logo.png" alt="Keka"></span><button class="dialog-close" type="button" aria-label="Close certifications">×</button></div>
