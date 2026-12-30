@@ -33,6 +33,6 @@ The animated HR graphic and icons are self-contained. The Keka logo is cropped f
 
 Career calculator: each job in profile.js has start and end in YYYY-MM format. Use end: null for a current job. The site calculates elapsed employment months, merging overlapping periods, and updates automatically. Since day-level employment dates are not supplied, these are month-based estimates. The footer uses the earliest listed career year. The company url field sets its employer website link.
 
-The HR solar-system background and orbiting icons run automatically, automatically on page load, with reduced-motion support and no visible motion control. AI-assisted workflow improvement is described as practical tool usage, not a formal qualification.
+The HR solar-system background and orbiting icons run automatically, automatically on page load, without any visible motion control. The orbit itself stays running; other page transitions respect reduced-motion settings. AI-assisted workflow improvement is described as practical tool usage, not a formal qualification.
 
 Fix for mismatched assets: index.html now embeds the matching CSS and interface script; profile.js stays separately editable, and loads with a versioned URL. Keep style.css and script.js as reference sources: for design or interface-code edits, update the embedded copies in index.html too. Upload the new index.html and all other files together. Press Ctrl+F5 after GitHub deployment.
