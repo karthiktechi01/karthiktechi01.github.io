@@ -10,7 +10,7 @@ window.PORTFOLIO = {
   summary: "HR and payroll professional with experience in QSR and retail operations. I coordinate payroll, attendance, onboarding, recruitment support, employee records and statutory compliance while partnering with store managers and operations teams.",
   metrics: [
     { value: "45", label: "Stores supported in salary-sheet coordination" },
-    { kind: "experience", value: "2 yrs 6 mos", label: "Total HR experience" },
+    { kind: "experience", value: "2 yrs 7 mos", label: "Total HR experience" },
     { value: "MBA", label: "Human Resource Management" }
   ],
   experience: [

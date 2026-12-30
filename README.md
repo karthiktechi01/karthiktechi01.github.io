@@ -31,7 +31,7 @@ Your personal email is included as the public contact address; your home address
 
 The animated HR graphic and icons are self-contained. The Keka logo is cropped from your supplied certificate; clicking it opens a certificate collection. Add later Keka credentials in profile.js with provider: "keka", a name, issuer, detail, and certificate PDF filename (upload each PDF too). The original certificate link and LinkedIn profile are public once published.
 
-Career calculator: each job in profile.js has start and end in YYYY-MM format. Use end: null for a current job. The site calculates elapsed employment months, merging overlapping periods, and updates automatically. Since day-level employment dates are not supplied, these are month-based estimates. The footer uses the earliest listed career year. The company url field sets its employer website link.
+Career calculator: each job in profile.js has start and end in YYYY-MM format. Use end: null for a current job. The site counts both joining and ending/current months (inclusive), merging overlapping or adjacent employment ranges and counting each calendar month only once in the total. This matches the month-counting convention shown in LinkedIn. It updates automatically; since day-level dates are not supplied, these are month-based estimates. The footer uses the earliest listed career year. The company url field sets its employer website link.
 
 The HR solar-system background and orbiting icons run automatically, automatically on page load, without any visible motion control. The orbit itself stays running; other page transitions respect reduced-motion settings. AI-assisted workflow improvement is described as practical tool usage, not a formal qualification.
 

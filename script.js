@@ -20,7 +20,7 @@
     use.setAttribute("href","#hr-"+(valid.includes(name)?name:"shield"));
     svg.append(use);wrap.append(svg);return wrap;
   };
-  // Month-resolution dates from the resume. Merge overlapping ranges so a transition month is never double-counted.
+  // Count both the joining and ending/current month. Merge overlapping or adjacent ranges so a transition month is never double-counted.
   const monthNumber = (value) => {
     if(typeof value!=="string" || !/^\d{4}-(0[1-9]|1[0-2])$/.test(value)) return null;
     const [y,m]=value.split("-").map(Number); return y*12+m-1;
@@ -35,7 +35,7 @@
   };
   const monthsLabel = n => {
     if(!Number.isFinite(n)||n<0)return "—";
-    if(n===0)return "<1 mo";
+    if(n===0)return "0 mos";
     const y=Math.floor(n/12), m=n%12;
     return [y?y+" "+(y===1?"yr":"yrs"):"",m?m+" "+(m===1?"mo":"mos"):""].filter(Boolean).join(" ");
   };
@@ -48,10 +48,10 @@
     let total=0, start=null, end=null;
     for(const [a,b] of ranges){
       if(start===null){start=a;end=b;}
-      else if(a<=end)end=Math.max(end,b);
-      else {total+=end-start;start=a;end=b;}
+      else if(a<=end+1)end=Math.max(end,b);
+      else {total+=end-start+1;start=a;end=b;}
     }
-    return start===null?0:total+end-start;
+    return start===null?0:total+end-start+1;
   };
   const refreshExperience=()=>{
     const current=nowMonth(), starts=p.experience.map(j=>monthNumber(j.start)).filter(x=>x!==null);
@@ -61,7 +61,7 @@
     document.querySelectorAll("[data-career-range]").forEach(el=>el.textContent=startYear+" – Present");
     document.querySelectorAll("[data-tenure]").forEach(el=>{
       const j=p.experience[Number(el.dataset.tenure)], span=j&&spanFor(j,current);
-      el.textContent=span?monthsLabel(span[1]-span[0]):"—";
+      el.textContent=span?monthsLabel(span[1]-span[0]+1):"—";
     });
   };
   document.querySelectorAll("[data-text]").forEach(el => el.textContent = p[el.dataset.text] ?? "");
